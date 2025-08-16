@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seth Lawrence Carreon - IT Student Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font -->
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom CSS to ensure icons are visible and text is readable */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a202c; /* Dark background color */
+            color: #e2e8f0; /* Light text color */
+        }
+        .lucide-icon {
+            stroke: #cbd5e1; /* Icon color */
+        }
+        /* Style for the sticky header on scroll */
+        .sticky-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(8px);
+            background-color: rgba(26, 32, 44, 0.8);
+        }
+        .card-bg {
+            background-color: #2d3748; /* Darker card background */
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        /* Smooth scrolling for anchor links */
+        html {
+            scroll-behavior: smooth;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        .fade-in {
+            animation: fadeIn 1.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="sticky-header shadow-lg transition-all duration-300">
+        <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#hero" class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">Seth Carreon</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="hover:text-cyan-400 transition-colors duration-200">About</a>
+                <a href="#projects" class="hover:text-cyan-400 transition-colors duration-200">Projects</a>
+                <a href="#skills" class="hover:text-cyan-400 transition-colors duration-200">Skills</a>
+                <a href="#contact" class="hover:text-cyan-400 transition-colors duration-200">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden">
+                <i data-lucide="menu" class="lucide-icon w-6 h-6"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-900/80 backdrop-blur-sm">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700">About</a>
+                <a href="#projects" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700">Projects</a>
+                <a href="#skills" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700">Skills</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Hero Section -->
+        <section id="hero" class="py-20 md:py-32 flex flex-col md:flex-row items-center justify-between gap-12 fade-in">
+            <div class="text-center md:text-left">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-4">
+                    Hello, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">Seth Lawrence Carreon</span>
+                </h1>
+                <p class="text-lg sm:text-xl lg:text-2xl text-gray-400 mb-8">
+                    IT Student & Data Management Specialist with experience in customer service and technical solutions.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#projects" class="bg-cyan-500 text-white font-semibold py-3 px-6 rounded-full shadow-lg hover:bg-cyan-600 transition-colors duration-200 transform hover:scale-105">
+                        View Projects
+                    </a>
+                    <a href="#contact" class="border border-cyan-500 text-cyan-500 font-semibold py-3 px-6 rounded-full hover:bg-cyan-500 hover:text-white transition-colors duration-200 transform hover:scale-105">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+            <div class="w-48 h-48 sm:w-64 sm:h-64 rounded-full overflow-hidden border-4 border-cyan-400 shadow-xl">
+                <!-- Replace with your professional photo URL -->
+                <img src="https://placehold.co/512x512/2d3748/e2e8f0?text=Your+Photo" alt="Your Photo" class="object-cover w-full h-full">
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-20 fade-in">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12">About Me</h2>
+            <div class="card-bg p-8 rounded-2xl shadow-lg">
+                <div class="space-y-6">
+                    <div class="bg-cyan-500/10 border border-cyan-500/20 rounded-lg p-4 mb-6">
+                        <h3 class="text-lg font-bold text-cyan-400 mb-2">Objective</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            A proactive and academically excellent BSIT student at PUP San Juan, with strong skills in Microsoft Office and Canva. Fast learner with hands-on experience in customer service, data entry, and organizing information. Dedicated to developing new skills through academic excellence and extracurricular activities.
+                        </p>
+                    </div>
+                    
+                    <p class="text-lg text-gray-300 leading-relaxed">
+                        Hello! I'm currently pursuing a Bachelor of Science in Information Technology at Polytechnic University of the Philippines – San Juan. As a recent high school graduate with High Honors, I bring strong academic excellence and a passion for technology to everything I do.
+                    </p>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h3 class="text-xl font-bold text-cyan-400 mb-3">Education</h3>
+                            <div class="space-y-2 text-gray-300">
+                                <p><strong>Polytechnic University of the Philippines – San Juan</strong></p>
+                                <p>Bachelor of Science in Information Technology (Ongoing)</p>
+                                <p><strong>High School Graduate (SY 2024-2025)</strong> – High Honors</p>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-xl font-bold text-cyan-400 mb-3">Work Experience</h3>
+                            <div class="space-y-3 text-gray-300">
+                                <div>
+                                    <p><strong>McDonald's – Service Crew</strong> (2.5 months)</p>
+                                    <p class="text-sm">Delivered quality customer service and maintained operational efficiency</p>
+                                </div>
+                                <div>
+                                    <p><strong>Data Entry Assistant</strong></p>
+                                    <p class="text-sm">Organized data and managed file conversion tasks</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-bold text-cyan-400 mb-3">Achievements</h3>
+                        <div class="grid md:grid-cols-3 gap-3 text-gray-300">
+                            <div class="bg-gray-700/50 p-3 rounded-lg">
+                                <p class="font-semibold">🏆 High Honors Graduate</p>
+                                <p class="text-sm">Academic excellence in high school</p>
+                            </div>
+                            <div class="bg-gray-700/50 p-3 rounded-lg">
+                                <p class="font-semibold">🤖 Youth Camp Robotics</p>
+                                <p class="text-sm">Developed technical & problem-solving skills</p>
+                            </div>
+                            <div class="bg-gray-700/50 p-3 rounded-lg">
+                                <p class="font-semibold">🏥 Best Intern Award</p>
+                                <p class="text-sm">Our Lady Of Lourdes Hospital - Best Research Presenter</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 fade-in">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12">My Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="project-card card-bg p-6 rounded-2xl shadow-lg transition-transform duration-300">
+                    <img src="https://placehold.co/400x250/3e4c5b/e2e8f0?text=Data+Management" alt="Data Management Project" class="rounded-lg mb-4 w-full h-auto">
+                    <h3 class="text-xl font-bold mb-2">Data Management System</h3>
+                    <p class="text-gray-400 mb-4">Comprehensive data organization and file conversion project utilizing advanced Excel techniques and data processing workflows.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-green-500/20 text-green-300 text-sm font-medium px-2 py-1 rounded-full">Microsoft Excel</span>
+                        <span class="bg-green-500/20 text-green-300 text-sm font-medium px-2 py-1 rounded-full">Data Processing</span>
+                        <span class="bg-green-500/20 text-green-300 text-sm font-medium px-2 py-1 rounded-full">File Conversion</span>
+                    </div>
+                    <a href="#" class="text-cyan-400 font-semibold hover:underline">View Details &rarr;</a>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card card-bg p-6 rounded-2xl shadow-lg transition-transform duration-300">
+                    <img src="https://placehold.co/400x250/3e4c5b/e2e8f0?text=Medical+Research" alt="Medical Research Project" class="rounded-lg mb-4 w-full h-auto">
+                    <h3 class="text-xl font-bold mb-2">Medical Research Presentation</h3>
+                    <p class="text-gray-400 mb-4">Award-winning research presentation at Our Lady Of Lourdes Hospital internship, recognized as Best Research Presenter.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-blue-500/20 text-blue-300 text-sm font-medium px-2 py-1 rounded-full">Research</span>
+                        <span class="bg-blue-500/20 text-blue-300 text-sm font-medium px-2 py-1 rounded-full">PowerPoint</span>
+                        <span class="bg-blue-500/20 text-blue-300 text-sm font-medium px-2 py-1 rounded-full">Medical Field</span>
+                    </div>
+                    <a href="#" class="text-cyan-400 font-semibold hover:underline">View Details &rarr;</a>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card card-bg p-6 rounded-2xl shadow-lg transition-transform duration-300">
+                    <img src="https://placehold.co/400x250/3e4c5b/e2e8f0?text=Robotics+Project" alt="Robotics Project" class="rounded-lg mb-4 w-full h-auto">
+                    <h3 class="text-xl font-bold mb-2">Youth Camp Robotics Project</h3>
+                    <p class="text-gray-400 mb-4">Participated in youth camp robotics program, developing teamwork, problem-solving, and technical skills through hands-on robotics challenges.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-red-500/20 text-red-300 text-sm font-medium px-2 py-1 rounded-full">Robotics</span>
+                        <span class="bg-red-500/20 text-red-300 text-sm font-medium px-2 py-1 rounded-full">Problem Solving</span>
+                        <span class="bg-red-500/20 text-red-300 text-sm font-medium px-2 py-1 rounded-full">Teamwork</span>
+                    </div>
+                    <a href="#" class="text-cyan-400 font-semibold hover:underline">View Details &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 fade-in">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12">My Skills</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <!-- Skill 1 -->
+                <div class="card-bg p-6 rounded-2xl shadow-lg">
+                    <i data-lucide="file-text" class="lucide-icon w-12 h-12 mx-auto mb-4"></i>
+                    <h3 class="text-xl font-bold">Microsoft Office</h3>
+                    <p class="text-gray-400">Excel, PowerPoint, Word</p>
+                </div>
+                <!-- Skill 2 -->
+                <div class="card-bg p-6 rounded-2xl shadow-lg">
+                    <i data-lucide="palette" class="lucide-icon w-12 h-12 mx-auto mb-4"></i>
+                    <h3 class="text-xl font-bold">Design</h3>
+                    <p class="text-gray-400">Canva</p>
+                </div>
+                <!-- Skill 3 -->
+                <div class="card-bg p-6 rounded-2xl shadow-lg">
+                    <i data-lucide="database" class="lucide-icon w-12 h-12 mx-auto mb-4"></i>
+                    <h3 class="text-xl font-bold">Data Management</h3>
+                    <p class="text-gray-400">Organization, File Conversion</p>
+                </div>
+                <!-- Skill 4 -->
+                <div class="card-bg p-6 rounded-2xl shadow-lg">
+                    <i data-lucide="users" class="lucide-icon w-12 h-12 mx-auto mb-4"></i>
+                    <h3 class="text-xl font-bold">Soft Skills</h3>
+                    <p class="text-gray-400">Adaptability, Teamwork, Fast Learner</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 fade-in">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12">Contact Me</h2>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-8">
+                <a href="mailto:sethlawrencecarreon@gmail.com" class="flex items-center gap-2 text-lg hover:text-cyan-400 transition-colors duration-200">
+                    <i data-lucide="mail" class="lucide-icon w-6 h-6"></i>
+                    sethlawrencecarreon@gmail.com
+                </a>
+                <a href="tel:+639365574790" class="flex items-center gap-2 text-lg hover:text-cyan-400 transition-colors duration-200">
+                    <i data-lucide="phone" class="lucide-icon w-6 h-6"></i>
+                    0936-557-4790
+                </a>
+                <div class="flex items-center gap-2 text-lg text-gray-400">
+                    <i data-lucide="map-pin" class="lucide-icon w-6 h-6"></i>
+                    San Juan City, Philippines
+                </div>
+                <a href="https://www.linkedin.com/in/seth-lawrence-carreon-62962b365/" target="_blank" class="flex items-center gap-2 text-lg hover:text-cyan-400 transition-colors duration-200">
+                    <i data-lucide="linkedin" class="lucide-icon w-6 h-6"></i>
+                    LinkedIn Profile
+                </a>
+            </div>
+            <!-- Optional Contact Form (requires a backend to work) -->
+            <!-- <div class="mt-12 w-full max-w-lg mx-auto card-bg p-8 rounded-2xl shadow-lg">
+                <form action="#" method="POST" class="space-y-4">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-300">Name</label>
+                        <input type="text" id="name" name="name" class="mt-1 block w-full rounded-md bg-gray-700 border-gray-600 text-gray-100 shadow-sm focus:border-cyan-500 focus:ring-cyan-500">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-300">Email</label>
+                        <input type="email" id="email" name="email" class="mt-1 block w-full rounded-md bg-gray-700 border-gray-600 text-gray-100 shadow-sm focus:border-cyan-500 focus:ring-cyan-500">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-300">Message</label>
+                        <textarea id="message" name="message" rows="4" class="mt-1 block w-full rounded-md bg-gray-700 border-gray-600 text-gray-100 shadow-sm focus:border-cyan-500 focus:ring-cyan-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-cyan-500 text-white font-bold py-3 px-6 rounded-md hover:bg-cyan-600 transition-colors duration-200">Send Message</button>
+                </form>
+            </div> -->
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-gray-500 border-t border-gray-700 mt-12">
+        <p>&copy; 2024 Seth Lawrence Carreon. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript for smooth scrolling and mobile menu -->
+    <script>
+        // Smooth scrolling for all anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Hide mobile menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Automatically call lucide.createIcons to render icons
+        window.addEventListener('load', () => {
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
